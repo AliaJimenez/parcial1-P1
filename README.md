@@ -1,43 +1,39 @@
-# Calculadora Matemática 🧮
+# Calculadora Matemática en Java 🧮
 
-Este repositorio contiene el desarrollo del **Primer Parcial (P1)** correspondiente a la materia de Programación I (Programacion Orientada a Objetos). El proyecto consiste en una aplicación de consola que implementa una calculadora matemática funcional utilizando programación estructurada y lógica condicional avanzada.
+Este proyecto consiste en el desarrollo de un motor de cálculo aritmético basado en consola utilizando **Java SE**. Su arquitectura interna está diseñada para manejar de forma aislada las operaciones matemáticas de control y las rutinas complementarias de formateo o validación de datos a través de cadenas de texto.
 
-El proyecto fue desarrollado utilizando el IDE **NetBeans** y está configurado para compilarse con **Apache Ant**.
-
----
-
-## 📋 Descripción del Proyecto
-
-La aplicación procesa operaciones aritméticas y lógicas basadas en entradas del usuario. Cuenta con una estructura limpia dividida en componentes esenciales dentro del paquete `calculadoramatematica`:
-
-*   **`CalculadoraMatematica.java`**: Clase principal que gestiona el flujo del examen, la captura de datos por consola, las estructuras de decisión (`switch`/`if-else`) y el procesamiento de los cálculos matemáticos.
-*   **`string.java`**: Clase auxiliar utilizada para el manejo, validación o formateo especializado de cadenas de texto dentro de la lógica del parcial.
+El proyecto está estructurado nativamente para ser gestionado y compilado mediante el IDE **NetBeans** con soporte de **Apache Ant**.
 
 ---
 
-## 🚀 Funcionalidades Desarrolladas
+## 📁 Estructura de Componentes
 
-*   **Procesamiento Aritmético:** Resolución de operaciones matemáticas básicas y complejas bajo requerimientos de examen.
-*   **Validación de Entradas:** Manejo de excepciones lógicas o validaciones de texto mediante la clase auxiliar.
-*   **Estructura Académica:** Código optimizado siguiendo las directrices de evaluación solicitadas en la materia.
+El código fuente del sistema reside dentro del paquete organizado `calculadoramatematica`:
 
----
-
-## 🛠️ Tecnologías Utilizadas
-
-*   **Lenguaje:** Java SE
-*   **Entorno de Desarrollo (IDE):** NetBeans
-*   **Sistema de Construcción:** Apache Ant (`build.xml`)
+*   **`CalculadoraMatematica.java`**: El orquestador principal del flujo del programa. Aloja los métodos condicionales y los bucles de interacción que capturan las entradas del usuario, ejecutan los cómputos solicitados y retornan las respuestas lógicas en la salida estándar.
+*   **`string.java`**: Componente utilitario especializado en la manipulación, saneamiento y validación estructural de datos de texto antes de ser admitidos por los métodos aritméticos principales.
 
 ---
 
-## 📦 Ejecución e Instalación
+## ⚙️ Características Técnicas
 
-### Requisitos previos
-*   Java Development Kit (JDK) 8 o superior instalado.
-*   NetBeans IDE (opcional, recomendado para desarrollo).
+*   **Tratamiento de Excepciones Lógicas:** Control de flujos numéricos inválidos y procesamiento seguro de cadenas.
+*   **Arquitectura Desacoplada:** Modularidad básica dividiendo la computación numérica de las utilidades de texto secundarias.
+*   **Estructura Ligera:** Compilación limpia optimizada para sistemas embebidos de consola nativos de Java.
 
-### Clonar y abrir el proyecto
-1. Copia el repositorio en tu entorno local:
-```bash
-   git clone https://github.com/AliaJimenez/CalculadoraMatematica
+---
+
+## 🛠️ Stack Utilizado
+
+*   **Lenguaje:** Java SE (Standard Edition)
+*   **Entorno de Desarrollo:** NetBeans IDE
+*   **Herramienta de Construcción:** Apache Ant (`build.xml`)
+
+---
+
+## 🚀 Despliegue Local
+
+### Importar en el IDE:
+1. Obtén una copia local del repositorio:
+   ```bash
+   git clone https://github.com/AliaJimenez/calculadora-matematica-poo
